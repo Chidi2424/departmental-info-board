@@ -1,0 +1,258 @@
+/* ========================= */
+/* RESPONSIVE DESIGN */
+/* ========================= */
+
+/* ========================= */
+/* HEADER RESPONSIVE DESIGN */
+/* ========================= */
+@media (max-width: 900px) {
+  /* Hide nav links by default */
+  .admin-nav {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(10px);
+    width: 40%;
+    height: 0;
+    overflow: hidden;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    border-bottom-left-radius: 0.5rem;
+  }
+
+  .admin-nav.open {
+    height: 40vh;
+    padding: 2rem 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .Topic {
+    font-size: 1.1rem;
+  }
+}
+
+/* For even smaller screens */
+@media (max-width: 600px) {
+  .admin-nav {
+    width: 40%;
+  }
+
+  .menu-icon {
+    font-size: 2.2rem;
+  }
+
+  .Topic {
+    font-size: 1.1rem;
+  }
+}
+
+
+/* ----------- TABLET VIEW (≤ 900px) ----------- */
+@media (max-width: 900px) {
+
+  /* Hero Title & Paragraph */
+  .home-h1 {
+    font-size: 3rem;
+    margin-top: 8rem;
+  }
+
+  .home-p1 {
+    font-size: 1.5rem;
+    padding: 0 2rem;
+  }
+
+  .title-con {
+    width: 80%;
+    padding: 2rem;
+  }
+
+  /* Announcement Section */
+  .grid-tempt-col-3 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3.2rem;
+  }
+
+  .Latest {
+    padding: 2.4rem 2.8rem;
+  }
+
+  /* Events Section */
+  .event-img {
+    height: 220px;
+  }
+
+  .event-link {
+    font-size: 1.5rem;
+    padding: 1.2rem 2.4rem;
+  }
+
+  /* Admin Page Text & Form */
+  .grid-admin {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .q {
+    margin-top: 8rem;
+  }
+
+  .q p {
+    font-size: 1.8rem;
+  }
+
+  .form {
+    margin: 3.2rem auto;
+    width: 90%;
+  }
+
+  .form-h2 {
+    font-size: 2.4rem;
+  }
+
+  .form-flex label {
+    font-size: 1.6rem;
+  }
+
+  .form-flex input {
+    font-size: 1.6rem;
+  }
+}
+
+/* ----------- MOBILE VIEW (≤ 600px) ----------- */
+@media (max-width: 600px) {
+
+  /* Hero Section */
+  .home-h1 {
+    font-size: 2.4rem;
+    margin-top: 6rem;
+  }
+
+  .home-p1 {
+    font-size: 1.3rem;
+    padding: 0 1.6rem;
+  }
+
+  .title-con {
+    width: 90%;
+    padding: 1.6rem;
+  }
+
+  /* Announcement Section */
+  .grid-tempt-col-3 {
+    grid-template-columns: 1fr;
+    gap: 2.4rem;
+  }
+
+  .Latest {
+    padding: 2rem;
+  }
+
+  /* Events Section */
+  .event-img {
+    height: 180px;
+  }
+
+  .event-link {
+    font-size: 1.3rem;
+    padding: 1rem 2rem;
+  }
+
+  /* Admin Page */
+  .q p {
+    font-size: 1.6rem;
+  }
+
+  .form-h2 {
+    font-size: 2rem;
+  }
+
+  .form-flex label,
+  .form-flex input {
+    font-size: 1.4rem;
+  }
+
+  /* Footer adjustments */
+  .footer {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    text-align: center;
+  }
+
+  .footer-top {
+    align-items: center;
+  }
+
+  .footer-gap {
+    gap: 1.6rem;
+  }
+
+  .fed {
+    font-size: 1.4rem;
+  }
+}
+
+/* ----------- EXTRA SMALL DEVICES (≤ 400px) ----------- */
+@media (max-width: 400px) {
+  .home-h1 {
+    font-size: 2rem;
+  }
+
+  .home-p1 {
+    font-size: 1.2rem;
+  }
+
+  .event-link {
+    font-size: 1.2rem;
+    padding: 0.8rem 1.8rem;
+  }
+
+  .footer {
+    grid-template-columns: 1fr;
+    padding: 3.2rem;
+  }
+
+  .footer-gap {
+    gap: 1rem;
+  }
+
+  .fed {
+    font-size: 1.2rem;
+  }
+}
+
+
+
+/* FOOTER  */
+
+@media (max-width: 900px) {
+  .footer {
+    grid-template-columns: 1fr 1fr;
+    text-align: center;
+    gap: 2.4rem;
+  }
+
+  .footer-top {
+    align-items: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer {
+    grid-template-columns: 1fr;
+    gap: 3.2rem;
+    text-align: center;
+  }
+
+  .footer-gap {
+    align-items: center;
+  }
+
+  .footer-lst {
+    padding: 2.4rem;
+  }
+}

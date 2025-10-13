@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="CSS/general.css" />
+    <link rel="stylesheet" href="CSS/style.css" />
+    <link rel="stylesheet" href="./CSS/media-queries.css" />
+    <title>Student Information Board</title>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </head>
+  <body>
+    <!-- NAV & HERO START -->
+    <div class="home-hero">
+      <header>
+        <div class="top-admin top-hero">
+          <nav class="nav-grid">
+            <!-- Department Logo & Title -->
+            <div class="department">
+              <figure>
+                <img
+                  src="img/IMG-20250905-WA0137-removebg-preview (1).png"
+                  alt="Futo logo"
+                  class="futo-logo"
+                />
+              </figure>
+              <div>
+                <p class="Topic">Department of Computer Science</p>
+              </div>
+            </div>
+
+            <!-- Hamburger Button -->
+            <div class="menu-toggle" id="menu-toggle">
+              <ion-icon name="menu-outline" class="menu-icon"></ion-icon>
+            </div>
+
+            <!-- Nav Links -->
+            <ul class="admin-nav" id="nav-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="#events">Events</a></li>
+              <li><a href="#announcements">Announcement</a></li>
+
+              <li><a href="admin.html">Admin Login</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <!-- Hero Text Section -->
+        <div class="title-con">
+          <h1 class="h1 home-h1">
+            Stay Connected With Your<br />Academic Community
+          </h1>
+          <p class="home-p1">
+            Get the latest announcements, upcoming events and important updates
+            from the Computer Science Website
+          </p>
+        </div>
+      </header>
+    </div>
+    <!-- NAV & HERO END-->
+
+    <main>
+      <!-- EVENTS CONTAINER START -->
+      <section id="events" class="events">
+        <div class="container con-gap">
+          <div>
+            <h2 class="secondary-h2">Upcoming Events</h2>
+            <div class="grid grid-tempt-col-3 margin-bot">
+              <div class="event-card">
+                <a href="#">
+                  <figure>
+                    <img
+                      src="img/web.jpeg"
+                      alt="Web design flyer"
+                      class="event-img"
+                    />
+                  </figure>
+                  <p>
+                    Join us for an exciting workshop where industry experts and
+                    professionals will share insights into the future of web
+                    design and development in the age of Artificial
+                    Intelligence.
+                  </p>
+                  <span class="span">
+                    <ion-icon
+                      name="calendar-number-outline"
+                      class="event-icon"
+                    ></ion-icon
+                    >November 4th, 2025
+                  </span>
+                  <span class="span"
+                    ><ion-icon name="time-outline" class="event-icon"></ion-icon
+                    >2:00:00 PM</span
+                  >
+                </a>
+              </div>
+              <div class="event-card">
+                <a href="#">
+                  <figure>
+                    <img
+                      src="img/research.jpeg"
+                      alt="Web Research flyer"
+                      class="event-img"
+                    />
+                  </figure>
+                  <p>
+                    Boost your research communication skills! FUTO announces the
+                    second cohort of its online course on 'Effective Skills and
+                    Tools for Communicating Research Outcomes,' funded by VREF
+                  </p>
+                  <span class="span">
+                    <ion-icon
+                      name="calendar-number-outline"
+                      class="event-icon"
+                    ></ion-icon
+                    >October 11th, 2025</span
+                  >
+                  <span class="span">
+                    <ion-icon name="time-outline" class="event-icon"></ion-icon
+                    >11:00:00 AM</span
+                  >
+                </a>
+              </div>
+              <div class="event-card">
+                <a href="#">
+                  <figure>
+                    <img
+                      src="img/alumni.jpeg"
+                      alt="Alumni design flyer"
+                      class="event-img"
+                    />
+                  </figure>
+                  <p>
+                    Join us for an inspiring conversation as you hear firsthand
+                    about the journey during and beyond the U.S. exchange
+                    program. Discover how international exposure can shape your
+                    academic, professional, and growth.
+                  </p>
+                  <span class="span">
+                    <ion-icon
+                      name="calendar-number-outline"
+                      class="event-icon"
+                    ></ion-icon>
+                    December 20th, 2025</span
+                  >
+                  <span class="span">
+                    <ion-icon name="time-outline" class="event-icon"></ion-icon
+                    >10:00:00 AM</span
+                  >
+                </a>
+              </div>
+              <div class="event-card">
+                <a href="#">
+                  <figure>
+                    <img
+                      src="img/corhort.jpeg"
+                      alt="Workshop design flyer"
+                      class="event-img"
+                    />
+                  </figure>
+                  <p>
+                    The Federal University of Technology Owerri (FUTO), in a
+                    significant move to enhance student employability,
+                    successfully hosted a "Career and Leadership Empowerment
+                    Workshop.
+                  </p>
+                  <span class="span">
+                    <ion-icon
+                      name="calendar-number-outline"
+                      class="event-icon"
+                    ></ion-icon
+                    >December 9th, 2025</span
+                  >
+                </a>
+              </div>
+              <div class="event-card">
+                <a href="#">
+                  <figure>
+                    <img
+                      src="img/post.jpg"
+                      alt="Postutme design flyer"
+                      class="event-img"
+                    />
+                  </figure>
+                  <p>
+                    The Postgraduate School of the Federal University of
+                    Technology, Owerri (FUTO), Imo State, Nigeria, invites
+                    applications from suitably qualified candidates for
+                    admission into full-time.
+                  </p>
+                  <span class="span">
+                    <ion-icon
+                      name="calendar-number-outline"
+                      class="event-icon"
+                    ></ion-icon
+                    >November 9th, 2025</span
+                  >
+                </a>
+              </div>
+              <div class="event-card">
+                <a href="#">
+                  <figure>
+                    <img
+                      src="img/IMG-20250905-WA0137-removebg-preview (1).png"
+                      alt="NACOS design flyer"
+                      class="event-img"
+                    />
+                  </figure>
+                  <p>
+                    ADVERTISEMENT FOR 2025/2026 FUTO POST-UTME SCREENING
+                    EXERCISE FOR SUPPLEMENTARY ADDMISSION
+                  </p>
+                  <span class="span">
+                    <ion-icon
+                      name="calendar-number-outline"
+                      class="event-icon"
+                    ></ion-icon
+                    >December 9th, 2025</span
+                  >
+                </a>
+              </div>
+            </div>
+            <a href="#" class="event-link">See More</a>
+          </div>
+        </div>
+      </section>
+      <!-- EVENTS CONTAINER START -->
+
+      <!-- ANNOUNCEMENTS CONTAINER START -->
+      <section id="announcements" class="container con-gap">
+        <div>
+          <h2 class="secondary-h2">Latest Announcements</h2>
+          <div class="grid grid-tempt-col-3">
+            <div class="Latest">
+              <p><strong>Hackathon week registration</strong></p>
+              <span>Nov 1, 2025 • Events</span>
+              <p>Register your team of up to 4 members.</p>
+            </div>
+            <div class="Latest">
+              <p><strong>Registration deadline extended</strong></p>
+              <span>Oct 21, 2025 • Administration</span>
+              <p>
+                Students who have outstanding documents should visit the office.
+              </p>
+            </div>
+            <div class="Latest">
+              <p><strong>Departmental Seminar: AI Ethics</strong></p>
+              <span>Oct 20, 2025 • Events</span>
+              <p>Speaker: Prof. Ada Eze. Time: 12:00PM.</p>
+            </div>
+            <div class="Latest">
+              <p><strong>Project Submission starts Sat 10am</strong></p>
+              <span>Oct 18, 2025 • Academic</span>
+              <p>Venue: Lab 2. Bring laptops.</p>
+            </div>
+            <div class="Latest">
+              <p><strong>CIT306 Project Submission starts Sat 10am</strong></p>
+              <span>Oct 18, 2025 • Academic</span>
+              <p>Venue: Lab 2. Bring laptops.</p>
+            </div>
+            <div class="Latest">
+              <p><strong>CIT306 Project Submission starts Sat 10am</strong></p>
+              <span>Oct 18, 2025 • Academic</span>
+              <p>Venue: Lab 2. Bring laptops.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ANNOUNCEMENTS CONTAINER END -->
+
+      <!-- FOOTER START -->
+      <footer>
+        <div class="footer">
+          <div class="footer-top">
+            <div class="department">
+              <figure>
+                <img
+                  src="img/IMG-20250905-WA0137-removebg-preview (1).png"
+                  alt="Futo logo"
+                  class="futo-logo"
+                />
+              </figure>
+
+              <p class="fed">Federal University of <br />Technology Owerri</p>
+            </div>
+
+            <div class="icon-box">
+              <ion-icon name="mail-outline" class="icon"></ion-icon>
+              <a href="mailto:info@futo.edu.ng"> info@futo.edu.ng</a>
+            </div>
+            <div class="icon-box">
+              <ion-icon name="call-outline" class="icon"></ion-icon>
+              <a href="tel:+2348067153799"> +2348067153799</a>
+            </div>
+            <div class="icon-box">
+              <ion-icon name="home-outline" class="icon"></ion-icon>
+              <address>1526, PMB, Owerri, Ihiagwa</address>
+            </div>
+          </div>
+          <div class="footer-gap">
+            <a href="index.html">Home</a>
+            <a href="#">Announcement</a>
+            <a href="admin.html">Admin Login</a>
+            <a href="#">Event</a>
+            <a href="#">Student Portal </a>
+            <a href="#">Results Portal</a>
+            <a href="#">Course Timetable</a>
+          </div>
+          <div class="footer-gap">
+            <a href="#">News</a>
+            <a href="#">Research</a>
+            <a href="#">Academics</a>
+            <a href="#">Academic Calender</a>
+            <a href="#">Location/Map </a>
+            <a href="#">Admission</a>
+          </div>
+          <div class="footer-gap">
+            <a href="#">IEEE</a>
+            <a href="#">NCC</a>
+            <a href="#">NUC</a>
+            <a href="#">TETFUND</a>
+            <a href="#">CISCO LMS</a>
+            <a href="#">FUTO Weather Repository</a>
+          </div>
+        </div>
+        <div class="footer-lst">
+          <p>
+            &copy 2025 All Rights Reserved. Federal University of Technology
+            Owerri
+          </p>
+        </div>
+      </footer>
+      <!-- FOOTER END -->
+    </main>
+
+    <script src="./js/app.js"></script>
+  </body>
+</html>

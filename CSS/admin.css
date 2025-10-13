@@ -1,0 +1,164 @@
+/* ===== ADMIN PAGE SECTION STYLING ===== */
+.section {
+  width: 100%;
+  padding: 5vh 8vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Grid Layout: text + form side by side on large screens */
+.grid-admin {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: start;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* ===== LEFT TEXT SECTION ===== */
+.q {
+  padding: 1rem 1.5rem;
+  text-shadow: 0 6px 3px black;
+}
+
+.h1 {
+  font-size: 4rem;
+  color: #fff;
+  margin-bottom: 2rem;
+  line-height: 1.5;
+}
+
+.q p {
+  font-size: 1.5rem;
+  line-height: 1.7;
+  color: #fff;
+}
+
+
+
+/* ===== RIGHT FORM SECTION ===== */
+.form {
+  padding: 2rem 2.5rem;
+  border-radius: 10rem 0.5rem;
+  box-shadow: 0 0.75rem 1.8rem rgba(0, 0, 0, 0.20);
+  width: 100%;
+  max-width: 550px;
+}
+
+.form-h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #fff;
+  margin-bottom: 2rem;
+  text-shadow: 0 6px 3px black;
+}
+
+.form-flex {
+  display: flex;
+  flex-direction: column;
+  gap: 1.3rem;
+}
+
+.form-flex-sub label {
+  display: block;
+  font-size: 1.3rem;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.form-flex-sub input {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 3px solid #ccc;
+  border-radius: 0.6rem;
+  font-size: 1.3rem;
+  transition: border-color 0.3s ease;
+}
+
+.form-flex-sub input:focus {
+  outline: none;
+  border-color: #436850;
+  box-shadow: 0 0 0 0.15rem rgba(0, 74, 173, 0.1);
+}
+
+/* Button Styling */
+.btn-reg {
+  display: inline-block;
+  text-align: center;
+  /* background-color: #004aad; */
+  color: #fff;
+  font-size: 1rem;
+  padding: 0.9rem;
+  border-radius: 0.6rem;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.btn-reg:hover {
+  background-color: transparent;
+  color: #436850;
+  border: 3px solid #436850;
+}
+
+.form p {
+  margin-top: 1.2rem;
+  text-align: center;
+  font-size: 1.5rem;
+}
+
+
+.form p a {
+  /* color: #004aad; */
+  text-decoration: none;
+  font-size: 1.5rem
+}
+
+.form p a:hover {
+  text-decoration: underline;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 900px) {
+  .grid-admin {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .q {
+    order: 1;
+  }
+
+  .form {
+    order: 2;
+    margin: 0 auto;
+  }
+
+  .h1 {
+    font-size: 1.8rem;
+  }
+
+  .form-h2 {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .section {
+    padding: 4vh 5vw;
+  }
+
+  .form {
+    padding: 1.5rem;
+  }
+
+  .form-flex-sub input {
+    padding: 0.7rem;
+    font-size: 0.9rem;
+  }
+
+  .btn-reg {
+    font-size: 0.95rem;
+  }
+}
