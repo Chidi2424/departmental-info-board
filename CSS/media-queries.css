@@ -6,6 +6,12 @@
 /* HEADER RESPONSIVE DESIGN */
 /* ========================= */
 @media (max-width: 900px) {
+  main {
+  padding: 0 1.2rem;
+}
+  .container {
+    padding: 0 0.8rem;
+  }
   /* Hide nav links by default */
   .admin-nav {
     position: absolute;

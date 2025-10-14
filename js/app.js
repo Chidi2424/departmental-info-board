@@ -48,3 +48,46 @@ menuToggle.addEventListener("click", () => {
     menuIcon.setAttribute("name", "menu-outline");
   }
 });
+
+
+// Filter Functionality for Archives
+const filterButtons = document.querySelectorAll(".filter-btn");
+const archiveCards = document.querySelectorAll(".archive-card");
+const dateInput = document.getElementById("filter-date-input");
+
+filterButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    // Activate current button
+    filterButtons.forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+
+    const type = btn.dataset.type;
+    archiveCards.forEach((card) => {
+      const matchType = type === "all" || card.dataset.type === type;
+      card.style.display = matchType ? "block" : "none";
+    });
+  });
+});
+
+dateInput.addEventListener("change", (e) => {
+  const selectedDate = e.target.value;
+  archiveCards.forEach((card) => {
+    const cardDate = card.dataset.date;
+    card.style.display = !selectedDate || cardDate === selectedDate ? "block" : "none";
+  });
+});
+
+
+
+// === ARCHIVE TOGGLE FUNCTIONALITY ===
+const archiveToggle = document.querySelector(".archive-toggle");
+const archivesSection = document.getElementById("archives");
+
+archiveToggle.addEventListener("click", () => {
+  const isVisible = archivesSection.classList.toggle("show");
+  archivesSection.classList.toggle("hidden", !isVisible);
+
+  archiveToggle.querySelector("p").textContent = isVisible
+    ? "Hide Archives"
+    : "View Archives";
+});

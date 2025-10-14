@@ -21,6 +21,7 @@
     <link rel="stylesheet" href="./CSS/media-queries.css" />
     <link rel="stylesheet" href="./CSS/event.css" />
     <link rel="stylesheet" href="./CSS/announcement.css" />
+    <link rel="stylesheet" href="./CSS/archive.css" />
     <title>Student Information Board</title>
     <script
       type="module"
@@ -86,7 +87,6 @@
       <section class="events con-gap" id="events">
         <div class="container">
           <h2 id="events" class="secondary-h2">Upcoming Events</h2>
-
           <div class="grid grid-tempt-col-3 event-grid">
             <!-- Event Card 1 -->
             <div class="event-card">
@@ -149,10 +149,14 @@
 
       <!-- EVENTS CONTAINER END -->
 
+
+      
+
       <!-- ANNOUNCEMENTS CONTAINER START -->
       <section class="announcements con-gap" id="announcements">
         <div class="container">
           <h2 class="secondary-h2">Latest Announcements</h2>
+          </div>
 
           <div class="grid grid-tempt-col-3 announcement-grid">
             <!-- Announcement Card 1 -->
@@ -195,6 +199,76 @@
       </section>
 
       <!-- ANNOUNCEMENTS CONTAINER END -->
+
+            <!-- ARCHIVE CONTAINER -->
+      <div class="archive-toggle">
+        <ion-icon
+          name="folder-open-outline"
+          class="archive-icon"
+            ></ion-icon>
+            <p>View Archives</p>
+      </div>
+
+
+      <!-- ARCHIVE CONTAINER START -->
+  
+      <!-- ARCHIVES SECTION START -->
+      <section class="archives con-gap hidden" id="archives">
+        <div class="container">
+          <h2 class="secondary-h2">Archives</h2>
+
+          <!-- FILTER BAR -->
+          <div class="archive-filter">
+            <div class="filter-buttons">
+              <button class="filter-btn active" data-type="all">All</button>
+              <button class="filter-btn" data-type="announcement">
+                Announcements
+              </button>
+              <button class="filter-btn" data-type="event">Events</button>
+            </div>
+
+            <div class="filter-date">
+              <label for="filter-date-input">Filter by Date:</label>
+              <input type="date" id="filter-date-input" class="date-input" />
+            </div>
+          </div>
+
+          <!-- ARCHIVE GRID -->
+          <div class="grid grid-tempt-col-3 archive-grid">
+            <div
+              class="archive-card"
+              data-type="announcement"
+              data-date="2025-09-15"
+            >
+              <h3 class="archive-title">Semester Result Upload</h3>
+              <span>September 15, 2025 • Announcement</span>
+              <p class="archive-text">
+                The department has completed uploading all student results for
+                the 2024/2025 session. Visit the student portal to check your
+                grades.
+              </p>
+              <a href="#" class="event-link">Read More</a>
+            </div>
+
+            <div class="archive-card" data-type="event" data-date="2025-08-21">
+              <h3 class="archive-title">AI Workshop Recap</h3>
+              <span>August 21, 2025 • Event</span>
+              <p class="archive-text">
+                The AI and Data Science Workshop held last August was a success,
+                featuring speakers from Microsoft and Google Africa.
+              </p>
+              <a href="#" class="event-link">Read More</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ARCHIVES SECTION END -->
+
+      <!-- ARCHIVE CONTAINER END -->
+
+
+
+
 
       <!-- FOOTER START -->
       <footer>
