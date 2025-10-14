@@ -96,74 +96,86 @@ LOGO
   gap: 1.6rem;
 }
 /* ==============================================================
-FOOTER
-============================================================ */
+FOOTER STYLING
+============================================================== */
 footer {
-  background: #436850;
+  background-color: #436850;
+  color: #adbca1;
+  padding: 4rem 6vw;
+  font-size: 1.4rem;
 }
+
+/* GRID LAYOUT */
 .footer {
-  max-width: 120rem;
-  margin: 0 4.8rem;
-  padding: 4.8rem 3.2rem 3.2rem 3.2rem;
-
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  align-items: center;
+  grid-template-columns: repeat(auto-fit, minmax(24rem, 1fr));
+  align-items: start;
   justify-content: center;
-  gap: 3.2rem;
+  gap: 3rem;
+  max-width: 120rem;
+  margin: 0 auto;
 }
 
-.footer-gap {
-  display: flex;
-  flex-direction: column;
-  gap: 2.4rem;
-  align-items: center;
-}
-
+/* LEFT COLUMN - LOGO & CONTACTS */
 .footer-top {
   display: flex;
   flex-direction: column;
-  gap: 2rem;
-  align-self: self-start;
+  gap: 1.6rem;
 }
 
-.footer a,
-.footer address,
-footer p {
-  color: #ADBC9F;
+.footer-top .department {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
 }
 
-.footer a:hover {
-  color: #123721;
-}
-
-footer p {
-  text-align: center;
-}
-
-.footer-lst {
-  background: black;
-  padding: 4.8rem;
-}
-
-.fed {
-  font-size: 1.6rem;
-  font-weight: 700;
-  color: #bbb8b8;
+.footer-top .fed {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #e1e6e1;
   text-transform: uppercase;
-}
-
-.icon {
-  height: 2.4rem;
-  width: 2.4rem;
-  color: #fff;
+  line-height: 1.4;
 }
 
 .icon-box {
   display: flex;
   align-items: center;
-  gap: 1.2rem;
+  gap: 0.8rem;
 }
+
+.icon {
+  font-size: 2rem;
+  color: #fff;
+}
+
+/* RIGHT COLUMN - LINKS */
+.footer-gap {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  align-items: flex-start;
+}
+
+.footer a {
+  color: #adbca1;
+  transition: color 0.3s ease;
+  font-weight: 500;
+}
+
+.footer a:hover {
+  color: #fff;
+}
+
+/* COPYRIGHT SECTION */
+.footer-lst {
+  color: #adbca1;
+  text-align: center;
+  padding: 2rem 1rem;
+  margin-top: 4rem;
+  font-size: 1.3rem;
+}
+
+
 /* ==============================================================
 GRID
 ============================================================ */

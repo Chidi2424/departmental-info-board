@@ -1,0 +1,66 @@
+/* ==============================================================
+EVENT CARDS LAYOUT
+============================================================== */
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(28rem, 1fr));
+  gap: 3rem;
+}
+
+.event-card {
+  background-color: #fff;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 0.6rem 1.2rem rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-0.5rem);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.25);
+  
+}
+
+.event-img {
+  width: 100%;
+  height: 20rem;
+  object-fit: cover;
+}
+
+.event-content {
+  padding: 2rem;
+}
+
+.event-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.event-description {
+  font-size: 1.4rem;
+  color: #555;
+  line-height: 1.6;
+  margin: 1.2rem 0 2rem;
+}
+
+.event-icon{
+  font-size: 2rem;
+  color: #888897
+}
+
+/* Responsive Spacing */
+@media (max-width: 768px) {
+  .event-grid {
+    gap: 2rem;
+  }
+
+  .event-content {
+    padding: 1.6rem;
+  }
+
+  .event-title {
+    font-size: 1.6rem;
+  }
+}

@@ -1,0 +1,73 @@
+/* ==============================================================
+ANNOUNCEMENT CARDS LAYOUT
+============================================================== */
+.announcement-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(28rem, 1fr));
+  gap: 3rem;
+}
+
+.Latest {
+  background-color: #fff;
+  border-radius: 1rem;
+  padding: 2.4rem;
+  box-shadow: 0 0.6rem 1.2rem rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Latest:hover {
+  transform: translateY(-0.5rem);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.25);
+}
+
+.announcement-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 0.8rem;
+}
+
+.Latest span {
+  font-size: 1.3rem;
+  color: #888;
+  display: block;
+  margin-bottom: 1.2rem;
+}
+
+.announcement-text {
+  font-size: 1.4rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+/* Reuse the existing .event-link styling for consistency */
+.Latest .event-link {
+  display: inline-block;
+  border: 2px solid #436850;
+  color: #436850;
+  font-size: 1.4rem;
+  border-radius: 0.6rem;
+  padding: 0.8rem 1.6rem;
+  transition: all 0.3s ease;
+}
+
+.Latest .event-link:hover {
+  background-color: #436850;
+  color: #fff;
+}
+
+/* Responsive Spacing */
+@media (max-width: 768px) {
+  .announcement-grid {
+    gap: 2rem;
+  }
+
+  .Latest {
+    padding: 2rem;
+  }
+
+  .announcement-title {
+    font-size: 1.6rem;
+  }
+}

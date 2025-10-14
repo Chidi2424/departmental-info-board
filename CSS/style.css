@@ -236,13 +236,13 @@ EVENTS
   text-align: center;
   border: 3px solid #436850;
   padding: 1.8rem 3.2rem;
-  margin: 0 auto;
+  margin: 1rem auto;
   border-radius: 6px;
   transition: all ease-in 0.4;
 }
 
 .event-link:hover {
-  background-color: #554606ea;
+  background-color: #436850;
   color: #fff;
 }
 
